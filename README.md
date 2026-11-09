@@ -24,7 +24,7 @@ Building intelligent systems that <b>see, reason, act, and stay secure.</b>
 
 ## Professional Profile
 
-I am a fourth-year **Computer Engineering student at the Egypt-Japan University of Science and Technology (E-JUST)** with a focus on **Artificial Intelligence, Machine Learning, Computer Vision, Cybersecurity, and Robotics**.
+I am a fifth-year **Computer Engineering student at the Egypt-Japan University of Science and Technology (E-JUST)** with a focus on **Artificial Intelligence, Machine Learning, Computer Vision, Cybersecurity, and Robotics**.
 
 My work centers on building complete engineering systems rather than isolated models — from data preparation and model development to backend integration, deployment, testing, and real-world evaluation.
 
