@@ -38,7 +38,7 @@ I have developed systems involving:
 - Autonomous robotics and embedded systems
 - Network security and enterprise cybersecurity
 
-I also worked on the Computer Vision pipeline for an underwater ROV that achieved **1st Place, Best Design, and Best Presentation at the MATE ROV 2026 Pioneer Level competition**.
+With Vortex Robotics, I built the Computer Vision pipeline for the Pioneer team **Nautix**, which won **1st Place, Best Design, and Best Presentation at the MATE ROV 2026 Pioneer Level competition**. For the 2027 season I joined the Explorer team **Titans** and now lead its 6-person Computer Vision team.
 
 ---
 
@@ -95,7 +95,9 @@ An end-to-end intelligent customer-support platform combining NLP classifiers, s
 
 Computer Vision and underwater robotics system developed for the MATE ROV competition.
 
-I worked on an AI pipeline for biodiversity analysis and underwater scene understanding.
+As a member of Vortex Robotics' Pioneer team, I built the AI pipeline for biodiversity analysis and underwater scene understanding.
+
+**2027 season:** Computer Vision Lead for the Explorer team (Titans), leading a 6-person team.
 
 **Key contributions**
 
@@ -315,6 +317,14 @@ A complete Machine Learning pipeline for heart-disease prediction using the UCI 
 ---
 
 # Experience & Professional Training
+
+### Vortex Robotics — Computer Vision Lead
+**Jan 2026 – Present**
+
+- **2027 season — Explorer team (Titans):** joined Aug 2026; Computer Vision Lead since Oct 2026, leading a 6-person team
+- Vision work for the 2027 MATE ROV Explorer missions: seagrass-bed change detection, mid-water organism identification versus marine snow, vision-guided autonomous cargo docking, and satellite-imagery hurricane tracking
+- **2026 season — Pioneer team (Nautix):** built the YOLOv8 computer vision pipeline (European green crab detection, trajectory interpolation, 3D coral reconstruction)
+- Nautix won 1st Place, Best Design and Best Presentation at the MATE ROV 2026 Pioneer Regional Competition
 
 ### Information Technology Institute — Applied AI Program, Level 2
 **Aug 2026 – Sep 2026**
