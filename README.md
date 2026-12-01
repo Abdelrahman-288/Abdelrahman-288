@@ -120,6 +120,31 @@ I worked on an AI pipeline for biodiversity analysis and underwater scene unders
 
 ---
 
+## Credit Card Fraud Detection — Kaggle Playground S6E11
+
+A competition pipeline for fraud detection on 700K transactions (1.7% fraud), ranked by ROC AUC.
+
+**Key results**
+
+- **Private leaderboard rank 162** — climbed **819 places** from the public board
+- Private AUC **0.94948**, 5-fold CV **0.95251**
+- Final submissions chosen by honest cross-validation instead of the public leaderboard
+
+**Pipeline**
+
+- Nested target encoding of numeric values, digits, decimals and feature interactions
+- GPU XGBoost, LightGBM and CatBoost, logistic regression and an MLP with periodic embeddings
+- Target-first GPT-2 language model that scores each row under both labels with Bayes' rule
+- Rank-normalized logistic stacker over ~290 out-of-fold models, fit on GPU with PyTorch L-BFGS
+
+**Technologies**
+
+`Python` `XGBoost` `LightGBM` `CatBoost` `PyTorch` `Transformers` `Scikit-learn` `Pandas`
+
+[View Repository](https://github.com/Abdelrahman-288/kaggle-credit-card-fraud)
+
+---
+
 ## Hybrid AI Malware Classification & Detection System
 
 A multi-stage malware-analysis platform combining deep learning, binary analysis, opcode modeling, explainable AI, and security tooling.
@@ -339,6 +364,7 @@ Completed:
 | 🥇 1st Place — Pioneer Level | MATE ROV 2026 |
 | 🏆 Best Design Award | MATE ROV 2026 |
 | 🎤 Best Presentation Award | MATE ROV 2026 |
+| 📈 Rank 162 (+819) — Credit Card Fraud Detection | Kaggle Playground S6E11 |
 | 🛡 Fortinet Cybersecurity Program — 93% | NTI / ITIDA |
 | 🤖 Applied AI Program Level 2 | ITI |
 | 🧠 NVIDIA AI & LLM Programs | NVIDIA / ITI |
