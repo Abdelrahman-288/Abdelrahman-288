@@ -25,7 +25,7 @@ I build complete systems, not isolated models: data, training, evaluation, backe
 
 ### Highlights
 
-| | |
+| Achievement | Where |
 |:--|:--|
 | **1st Place · Best Design · Best Presentation** | MATE ROV 2026 Pioneer Regional, team Nautix |
 | **2 papers** | MedGU-26 (presented) · IEEE JAC-ECC 2026 (accepted) |
