@@ -117,6 +117,6 @@ More: [RAG document assistant](https://github.com/Abdelrahman-288/RAG-Powered-Do
 ---
 
 <div align="center">
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=Abdelrahman-288&show_icons=true&theme=transparent&hide_border=true&hide_title=true&text_color=8b949e&icon_color=8b949e" alt="GitHub stats"/>
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdelrahman-288&layout=compact&theme=transparent&hide_border=true&text_color=8b949e" alt="Top languages"/>
+<img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Abdelrahman-288&theme=transparent" alt="GitHub stats"/>
+<img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Abdelrahman-288&theme=transparent" alt="Most committed languages"/>
 </div>
