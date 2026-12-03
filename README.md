@@ -30,7 +30,7 @@ I build complete systems, not isolated models: data, training, evaluation, backe
 | **1st Place · Best Design · Best Presentation** | MATE ROV 2026 Pioneer Regional, team Nautix |
 | **2 papers** | MedGU-26 (presented) · IEEE JAC-ECC 2026 (accepted) |
 | **Rank 162, up 819 places** | Kaggle Playground S6E11, credit card fraud |
-| **5 industry internships** | EZDK · PETROJET · GIECO · ETHYDCO |
+| **4 industry internships** | EZDK · PETROJET · GIECO · ETHYDCO |
 | **93% in a 120-hour program** | Fortinet Cybersecurity, NTI / ITIDA |
 
 ---
@@ -60,7 +60,7 @@ JAC-ECC 2026, accepted · IEEE Xplore, to appear · [code](https://github.com/Ab
 | [**ESP fault-diagnosis benchmark**](https://github.com/Abdelrahman-288/esp-multiparadigm-benchmark) | Leakage-free, reproducible class-incremental learning benchmark for electrical submersible pump vibration data | Rarest fault outnumbered 68.6 : 1 |
 | [**NeuroFusion**](https://github.com/Abdelrahman-288/NeuroFusion) | Research platform for brain MRI and EEG models with a validated data layer and 3D segmentation training | Patient-level splits · leakage audits |
 
-More: [RAG document assistant](https://github.com/Abdelrahman-288/RAG-Powered-Document-Assistant) · [Tennis match analytics](https://github.com/Abdelrahman-288/Tennis-Analysis) · [Deep face detection](https://github.com/Abdelrahman-288/Deep_Face_Detection_Project) · [Robotic conveyor sorting](https://github.com/Abdelrahman-288/robotic-conveyor-sorting-system) · [Heart disease prediction](https://github.com/Abdelrahman-288/Heart_Disease_Prediction)
+More: [RAG document assistant](https://github.com/Abdelrahman-288/RAG-Powered-Document-Assistant) · Tennis match analytics · Deep face detection · [Robotic conveyor sorting](https://github.com/Abdelrahman-288/robotic-conveyor-sorting-system) · [Heart disease prediction](https://github.com/Abdelrahman-288/Heart_Disease_Prediction)
 
 ---
 
